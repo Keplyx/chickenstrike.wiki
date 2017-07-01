@@ -11,7 +11,7 @@ In this gamemode, CTs are always alone in their team, playing as the chicken OP.
 ## What is the difference between a regular player and the Chicken OP?
 As the OP is a chicken, he can move at the speed of a chicken, but he also has special abilities. If he presses "crouch", he will walk like a real chicken, if he jumps while walking, he will perform a **super jump**. When pressing "walk, he will run like a real chicken, if he doesn't press "crouch" or "walk", he will sprint, and if he jumps while sprinting, he will **dash** forward. While falling, pressing "jump" will **slow his fall**. But be careful, once the OP has garbed the hostage, he cannot use these abilities anymore!
 
-He **does not make footsteps sounds**, and can use **taunts** (hold knife + <reload>).
+He **does not make footsteps sounds**, and can use **taunts** (hold knife + "reload").
 
 Use these abilities to escape from Terrorists and quickly rescue hostages!
 
