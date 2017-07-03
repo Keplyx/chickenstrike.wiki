@@ -1,6 +1,6 @@
 # Here you can have a preview of the plugin
 
-## [Watch the presentation video!](https://www.youtube.com/watch?v=f6aps0025Hg)
+## [:globe_with_meridians: Watch the presentation video!](https://www.youtube.com/watch?v=f6aps0025Hg)
 
 ![20170703163624_1](https://user-images.githubusercontent.com/23726131/27797494-32d36614-600e-11e7-948c-d0db6c53733a.jpg)
 ![20170703163631_1](https://user-images.githubusercontent.com/23726131/27797495-32d91686-600e-11e7-9fe5-c3acb3a8aeb4.jpg)
