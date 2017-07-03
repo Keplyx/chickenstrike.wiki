@@ -13,7 +13,7 @@ You can choose whether to use the custom weapons, the chicken OP sprint speed, h
 ## Maps
 This plugin is intended to work on the map Militia (cs_militia), like in the original animation, but it will work in any hostage map.
 
-You can use it in other maps but it hasn't been tested and will most probably have bugs.
+You can use it in other maps but it wasn't tested and will most probably have bugs.
 
 ## GameMode
 This plugin is made for **classic casual** or **classic competitive**. Using this plugin in an other gamemode will most probably break it.
